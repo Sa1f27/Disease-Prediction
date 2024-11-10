@@ -4,7 +4,7 @@ import numpy as np
 import google.generativeai as genai
 
 # Configure Google Generative AI with your API key
-genai.configure(api_key="YOUR_GOOGLE_API_KEY")  # Replace with your actual API key
+genai.configure(api_key="Your Key")  # Replace with your actual API key
 
 def display():
     st.title("Stroke Prediction App")
